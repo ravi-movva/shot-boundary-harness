@@ -1,32 +1,35 @@
-# Shot Boundary Detection: PySceneDetect vs. TransNetV2 vs. AutoShot
+# shot-boundary-harness
 
-Reproducible three-tier benchmark of shot-boundary detection:
+Reproducible harness for comparing three shot-boundary detectors on the same video:
 
 | Tier | Tool | What it represents |
 |---|---|---|
-| Classical | PySceneDetect | Pixel-difference heuristic (fast, CPU, no ML) |
-| Learned SOTA (2020) | TransNetV2 | CNN trained on shot boundaries |
-| NAS SOTA (2023) | AutoShot | Architecture search on the TransNetV2 backbone |
+| Classical | [PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | Pixel-difference heuristic (fast, CPU, no ML) |
+| Learned (2020) | [TransNetV2](https://github.com/soCzech/TransNetV2) | CNN trained on shot boundaries |
+| NAS (2023) | [AutoShot](https://github.com/wentaozhu/AutoShot) | Architecture search on the TransNetV2 backbone |
 
-## Setup
+One command runs all three; every tool writes the same JSON schema so results are directly comparable.
+
+## Quick start
 
 Requires Python ≥3.10 and `ffmpeg` on your PATH.
 
 ```bash
-# 1. Create an environment
-python3 -m venv .venv && source .venv/bin/activate
+git clone https://github.com/ravi-movva/shot-boundary-harness.git
+cd shot-boundary-harness
 
-# 2. Install shared deps + PySceneDetect + TransNetV2 (PyTorch port, from PyPI)
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
-# 3. Fetch AutoShot (research code + weights — no pip package)
-bash setup_autoshot.sh
-# clones github.com/wentaozhu/AutoShot into external/AutoShot and guides the
-# ckpt_0_200_0.pth download (Google Drive / Baidu). See the script for links.
+bash fetch_sintel.sh          # download test clips into data/
+bash setup_autoshot.sh        # clone AutoShot + download weights
+
+python harness.py data/sintel_trailer-1080p.mp4 --tool all
+python metrics.py --tool transnetv2 --tolerance 5 --by-type
 ```
 
-> `ffmpeg` install: macOS `brew install ffmpeg` · Ubuntu `sudo apt install ffmpeg`.
-> GPU is optional but ~10–50x faster for TransNetV2/AutoShot (Day 5 measures this).
+> `ffmpeg`: macOS `brew install ffmpeg` · Ubuntu `sudo apt install ffmpeg`  
+> GPU is optional but ~10–50× faster for TransNetV2/AutoShot.
 
 ## Verify the install
 
@@ -37,23 +40,21 @@ python -c "import os; print('autoshot repo ok' if os.path.isdir('external/AutoSh
 ffmpeg -version | head -1
 ```
 
-## Run detection (Day 1+)
+## Run detection
 
 ```bash
-# All three tools, one clip -> results/<clip>.<tool>.json
-python harness.py clips/news_hardcuts.mp4 --tool all
+# All three tools -> results/<clip>.<tool>.json
+python harness.py data/sintel_trailer-1080p.mp4 --tool all
 
-# Just AutoShot (uses external/AutoShot + ckpt_0_200_0.pth by default)
-python harness.py clips/dissolves.mp4 --tool autoshot --autoshot-threshold 0.296
-
-# Just PySceneDetect with a custom threshold (Day 3 threshold sweep)
-python harness.py clips/flashes.mp4 --tool pyscenedetect --threshold 20
+# Single tool
+python harness.py data/sintel_trailer-1080p.mp4 --tool pyscenedetect --threshold 27
+python harness.py data/sintel_trailer-1080p.mp4 --tool autoshot --autoshot-threshold 0.296
 ```
 
 `--tool both` = pyscenedetect + transnetv2; `--tool all` adds autoshot.
 Each tool writes an identical JSON schema, so a missing/failed tool never blocks the others.
 
-## Score against ground truth (Day 4)
+## Score against ground truth
 
 Put hand/dataset labels in `results/gt/<clip>.gt.json`:
 
@@ -78,6 +79,18 @@ python metrics.py --tool autoshot     --tolerance 5 --by-type
 `--by-type` prints overall, cut-only, and gradual-only P/R/F1 — the core comparison table.
 `metrics.py` keys off the tool name in each filename, so AutoShot is scored with no code change.
 
+## Reference results (Sintel trailer)
+
+Hand-labeled ground truth: `results/gt/sintel_trailer-1080p.gt.json` (14 boundaries, ±5-frame tolerance).
+
+| Tool | Overall F1 | Hard cuts | Gradual |
+|---|---|---|---|
+| PySceneDetect | 0.52 | 6/6 | 0/8 |
+| TransNetV2 | 0.96 | 6/6 | 7/8 |
+| AutoShot | 0.75 | 5/6 | 7/8 |
+
+Reproduce with `python metrics.py --tool <name> --tolerance 5 --by-type`.
+
 ## Layout
 
 ```
@@ -88,12 +101,18 @@ label_sintel.py       # helper for hand-labeling ground truth
 setup_autoshot.sh     # clone AutoShot + guide the weights download
 fetch_sintel.sh       # download the Sintel trailer test clip
 requirements.txt
-scene_pipeline/       # CPU-only layered detector (base + twin-comparison + router)
-clips/                # your test videos (create this)
-results/              # per-clip predictions (auto-created)
-results/gt/           # ground-truth labels (you provide)
-external/AutoShot/    # cloned AutoShot repo + ckpt_0_200_0.pth
+scene_pipeline/       # optional CPU-only layered detector (base + twin-comparison)
+data/                 # test videos (fetch_sintel.sh)
+clips/                # your own test videos
+results/              # per-clip predictions
+results/gt/           # ground-truth labels
+external/AutoShot/    # cloned via setup_autoshot.sh (not in git)
 ```
+
+## scene_pipeline (optional)
+
+A CPU-only, ML-free layered detector for hard cuts + fades + cross-dissolves.
+See `scene_pipeline/pipeline.py` and `scene_pipeline/benchmark.py`.
 
 ## AutoShot notes
 
@@ -106,10 +125,6 @@ external/AutoShot/    # cloned AutoShot repo + ckpt_0_200_0.pth
   so on clean hard cuts the two should nearly agree. A large divergence there means
   a preprocessing bug in the adapter, not a real model difference.
 
-## Datasets for Day 4
+## License
 
-TransNetV2/AutoShot are commonly benchmarked on ClipShots, BBC Planet Earth, and RAI;
-AutoShot also ships the short-form **SHOT** dataset (Google Drive / Baidu, see the
-[AutoShot repo](https://github.com/wentaozhu/AutoShot)). Its headline +4.2% F1 over
-TransNetV2 is measured on SHOT (short-form video) — cite the ClipShots/BBC/RAI numbers
-(~1%) if your content is long-form/broadcast.
+MIT — see [LICENSE](LICENSE).
