@@ -1,0 +1,104 @@
+{
+  "fps": 24.0,
+  "boundaries": [
+    {
+      "frame": 121,
+      "type": "boundary",
+      "score": 0.00023408469860441983
+    },
+    {
+      "frame": 208,
+      "type": "boundary",
+      "score": 0.14835229516029358
+    },
+    {
+      "frame": 295,
+      "type": "boundary",
+      "score": 0.07514724135398865
+    },
+    {
+      "frame": 334,
+      "type": "boundary",
+      "score": 0.0005096207023598254
+    },
+    {
+      "frame": 396,
+      "type": "boundary",
+      "score": 1.4015384977028589e-06
+    },
+    {
+      "frame": 420,
+      "type": "boundary",
+      "score": 0.0008676014258526266
+    },
+    {
+      "frame": 453,
+      "type": "boundary",
+      "score": 0.2791116237640381
+    },
+    {
+      "frame": 505,
+      "type": "boundary",
+      "score": 0.04696192219853401
+    },
+    {
+      "frame": 540,
+      "type": "boundary",
+      "score": 0.15322887897491455
+    },
+    {
+      "frame": 571,
+      "type": "boundary",
+      "score": 5.497021902556298e-06
+    },
+    {
+      "frame": 621,
+      "type": "boundary",
+      "score": 2.2626966256211745e-06
+    },
+    {
+      "frame": 672,
+      "type": "boundary",
+      "score": 0.007350389380007982
+    },
+    {
+      "frame": 690,
+      "type": "boundary",
+      "score": 0.046702831983566284
+    },
+    {
+      "frame": 763,
+      "type": "boundary",
+      "score": 0.08118332177400589
+    },
+    {
+      "frame": 783,
+      "type": "boundary",
+      "score": 0.05849601700901985
+    },
+    {
+      "frame": 841,
+      "type": "boundary",
+      "score": 0.2857076823711395
+    },
+    {
+      "frame": 1163,
+      "type": "boundary",
+      "score": 1.4429695511353202e-05
+    },
+    {
+      "frame": 1220,
+      "type": "boundary",
+      "score": 0.0131789930164814
+    }
+  ],
+  "params": {
+    "prob_threshold": 0.296,
+    "weights": "/Users/rmovva/localRepo/ai/TransNetV2_sceneDetection/external/AutoShot/ckpt_0_200_0.pth",
+    "device": "cpu",
+    "autoshot_repo": "/Users/rmovva/localRepo/ai/TransNetV2_sceneDetection/external/AutoShot"
+  },
+  "video": "sintel_trailer-1080p.mp4",
+  "tool": "autoshot",
+  "runtime_sec": 9.449
+}

@@ -1,0 +1,63 @@
+{
+  "video": "sintel_trailer-1080p.mp4",
+  "_fps": 24.0,
+  "_labeled_with": "label_sintel.py",
+  "boundaries": [
+    {
+      "frame": 121,
+      "type": "gradual"
+    },
+    {
+      "frame": 208,
+      "type": "gradual"
+    },
+    {
+      "frame": 325,
+      "type": "gradual"
+    },
+    {
+      "frame": 334,
+      "type": "cut"
+    },
+    {
+      "frame": 396,
+      "type": "cut"
+    },
+    {
+      "frame": 420,
+      "type": "cut"
+    },
+    {
+      "frame": 571,
+      "type": "cut"
+    },
+    {
+      "frame": 621,
+      "type": "cut"
+    },
+    {
+      "frame": 658,
+      "type": "cut"
+    },
+    {
+      "frame": 672,
+      "type": "gradual"
+    },
+    {
+      "frame": 689,
+      "type": "gradual"
+    },
+    {
+      "frame": 783,
+      "type": "gradual"
+    },
+    {
+      "frame": 1163,
+      "type": "gradual"
+    },
+    {
+      "frame": 1220,
+      "type": "gradual"
+    }
+  ]
+}

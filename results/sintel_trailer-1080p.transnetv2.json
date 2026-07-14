@@ -1,0 +1,78 @@
+{
+  "fps": 24.0,
+  "boundaries": [
+    {
+      "frame": 121,
+      "type": "boundary",
+      "score": 0.1652469038963318
+    },
+    {
+      "frame": 208,
+      "type": "boundary",
+      "score": 0.46638885140419006
+    },
+    {
+      "frame": 334,
+      "type": "boundary",
+      "score": 0.00713995611295104
+    },
+    {
+      "frame": 396,
+      "type": "boundary",
+      "score": 0.0006541823386214674
+    },
+    {
+      "frame": 420,
+      "type": "boundary",
+      "score": 0.027280418202280998
+    },
+    {
+      "frame": 571,
+      "type": "boundary",
+      "score": 0.0032513290643692017
+    },
+    {
+      "frame": 621,
+      "type": "boundary",
+      "score": 0.001486507710069418
+    },
+    {
+      "frame": 658,
+      "type": "boundary",
+      "score": 0.0003062462783418596
+    },
+    {
+      "frame": 672,
+      "type": "boundary",
+      "score": 0.012276767753064632
+    },
+    {
+      "frame": 689,
+      "type": "boundary",
+      "score": 0.49342918395996094
+    },
+    {
+      "frame": 783,
+      "type": "boundary",
+      "score": 0.09803950786590576
+    },
+    {
+      "frame": 1163,
+      "type": "boundary",
+      "score": 0.010354715399444103
+    },
+    {
+      "frame": 1220,
+      "type": "boundary",
+      "score": 0.0710151344537735
+    }
+  ],
+  "params": {
+    "prob_threshold": 0.5,
+    "weights": "None",
+    "device": "auto"
+  },
+  "video": "sintel_trailer-1080p.mp4",
+  "tool": "transnetv2",
+  "runtime_sec": 8.26
+}

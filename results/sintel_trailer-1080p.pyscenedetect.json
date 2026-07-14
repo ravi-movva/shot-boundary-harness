@@ -1,0 +1,58 @@
+{
+  "fps": 24.0,
+  "boundaries": [
+    {
+      "frame": 334,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 396,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 420,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 526,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 571,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 621,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 658,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 719,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 771,
+      "type": "cut",
+      "score": null
+    }
+  ],
+  "params": {
+    "threshold": 27.0,
+    "min_scene_len": 15,
+    "backend": "opencv"
+  },
+  "video": "sintel_trailer-1080p.mp4",
+  "tool": "pyscenedetect",
+  "runtime_sec": 1.929
+}

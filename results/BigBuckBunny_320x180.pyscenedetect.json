@@ -1,0 +1,683 @@
+{
+  "fps": 24.0,
+  "boundaries": [
+    {
+      "frame": 285,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 378,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 553,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 1145,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 1346,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 1456,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 1531,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 1666,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 1711,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 1763,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 1813,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 1919,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 2154,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 2194,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 2394,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 2494,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 2704,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 2831,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 2901,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 2963,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 3045,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 3513,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 3578,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 3744,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 3860,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 3895,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 3919,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 3989,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4032,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4069,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4227,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4266,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4332,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4463,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4544,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4612,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4672,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4697,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4726,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4796,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4900,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4942,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 4979,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 5013,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 5079,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 5131,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 5292,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 5371,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 5430,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 5518,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 5579,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 5809,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 5844,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6018,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6048,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6088,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6128,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6168,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6208,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6228,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6268,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6308,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6348,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6388,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6488,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6623,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6650,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6670,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6713,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6753,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 6833,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7013,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7093,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7131,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7325,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7399,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7500,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7546,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7613,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7661,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7732,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7769,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 7953,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 8024,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 8085,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 8154,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 8908,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 8945,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9009,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9080,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9148,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9379,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9420,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9468,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9507,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9575,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9719,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9795,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9850,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9891,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 9987,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10016,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10081,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10097,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10125,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10184,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10234,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10260,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10303,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10339,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10409,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10453,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10574,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10612,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10637,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10674,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10842,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10868,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 10999,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 11312,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 11349,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 11524,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 11560,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 11612,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 11671,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 11728,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 11756,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 12984,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 13007,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 13224,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 13260,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 13920,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 13942,
+      "type": "cut",
+      "score": null
+    },
+    {
+      "frame": 14314,
+      "type": "cut",
+      "score": null
+    }
+  ],
+  "params": {
+    "threshold": 27.0,
+    "min_scene_len": 15,
+    "backend": "opencv"
+  },
+  "video": "BigBuckBunny_320x180.mp4",
+  "tool": "pyscenedetect",
+  "runtime_sec": 2.384
+}

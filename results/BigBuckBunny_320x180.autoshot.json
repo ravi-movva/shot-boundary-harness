@@ -1,0 +1,719 @@
+{
+  "fps": 24.0,
+  "boundaries": [
+    {
+      "frame": 36,
+      "type": "boundary",
+      "score": 0.28663766384124756
+    },
+    {
+      "frame": 285,
+      "type": "boundary",
+      "score": 5.793753530269896e-07
+    },
+    {
+      "frame": 378,
+      "type": "boundary",
+      "score": 7.19884201316745e-06
+    },
+    {
+      "frame": 553,
+      "type": "boundary",
+      "score": 1.1552644537005108e-05
+    },
+    {
+      "frame": 611,
+      "type": "boundary",
+      "score": 0.27519914507865906
+    },
+    {
+      "frame": 1145,
+      "type": "boundary",
+      "score": 9.234991011908278e-06
+    },
+    {
+      "frame": 1346,
+      "type": "boundary",
+      "score": 1.5426187019329518e-05
+    },
+    {
+      "frame": 1456,
+      "type": "boundary",
+      "score": 0.00011791886208811775
+    },
+    {
+      "frame": 1531,
+      "type": "boundary",
+      "score": 5.780496437068905e-08
+    },
+    {
+      "frame": 1666,
+      "type": "boundary",
+      "score": 2.1191151972743683e-05
+    },
+    {
+      "frame": 1711,
+      "type": "boundary",
+      "score": 1.5893872387096053e-06
+    },
+    {
+      "frame": 1763,
+      "type": "boundary",
+      "score": 6.790613156226755e-07
+    },
+    {
+      "frame": 1813,
+      "type": "boundary",
+      "score": 2.6196437829639763e-05
+    },
+    {
+      "frame": 1919,
+      "type": "boundary",
+      "score": 2.2819398509454913e-05
+    },
+    {
+      "frame": 2154,
+      "type": "boundary",
+      "score": 2.5081302737817168e-05
+    },
+    {
+      "frame": 2194,
+      "type": "boundary",
+      "score": 2.460388486724696e-06
+    },
+    {
+      "frame": 2394,
+      "type": "boundary",
+      "score": 6.179744559631217e-06
+    },
+    {
+      "frame": 2494,
+      "type": "boundary",
+      "score": 0.0002288688556291163
+    },
+    {
+      "frame": 2704,
+      "type": "boundary",
+      "score": 0.00010420230682939291
+    },
+    {
+      "frame": 2831,
+      "type": "boundary",
+      "score": 4.3858389631168393e-07
+    },
+    {
+      "frame": 2901,
+      "type": "boundary",
+      "score": 7.310082582989708e-05
+    },
+    {
+      "frame": 2963,
+      "type": "boundary",
+      "score": 8.296847227029502e-05
+    },
+    {
+      "frame": 3045,
+      "type": "boundary",
+      "score": 1.507617184870469e-06
+    },
+    {
+      "frame": 3513,
+      "type": "boundary",
+      "score": 8.175746916094795e-05
+    },
+    {
+      "frame": 3578,
+      "type": "boundary",
+      "score": 3.078249574173242e-05
+    },
+    {
+      "frame": 3744,
+      "type": "boundary",
+      "score": 1.881880234577693e-05
+    },
+    {
+      "frame": 3860,
+      "type": "boundary",
+      "score": 1.7746147932484746e-05
+    },
+    {
+      "frame": 3895,
+      "type": "boundary",
+      "score": 0.00024421719717793167
+    },
+    {
+      "frame": 3919,
+      "type": "boundary",
+      "score": 4.027178420074051e-06
+    },
+    {
+      "frame": 3989,
+      "type": "boundary",
+      "score": 0.00010803503391798586
+    },
+    {
+      "frame": 4032,
+      "type": "boundary",
+      "score": 1.13413398139528e-06
+    },
+    {
+      "frame": 4069,
+      "type": "boundary",
+      "score": 0.00047034648014232516
+    },
+    {
+      "frame": 4227,
+      "type": "boundary",
+      "score": 0.00013517940533347428
+    },
+    {
+      "frame": 4266,
+      "type": "boundary",
+      "score": 0.00016284956654999405
+    },
+    {
+      "frame": 4332,
+      "type": "boundary",
+      "score": 8.882145630195737e-05
+    },
+    {
+      "frame": 4463,
+      "type": "boundary",
+      "score": 0.00018326099961996078
+    },
+    {
+      "frame": 4544,
+      "type": "boundary",
+      "score": 2.1028730770922266e-05
+    },
+    {
+      "frame": 4612,
+      "type": "boundary",
+      "score": 0.00040233891922980547
+    },
+    {
+      "frame": 4672,
+      "type": "boundary",
+      "score": 0.00014985712186899036
+    },
+    {
+      "frame": 4697,
+      "type": "boundary",
+      "score": 0.0005616779089905322
+    },
+    {
+      "frame": 4726,
+      "type": "boundary",
+      "score": 2.031014082604088e-05
+    },
+    {
+      "frame": 4796,
+      "type": "boundary",
+      "score": 3.575189475668594e-05
+    },
+    {
+      "frame": 4900,
+      "type": "boundary",
+      "score": 2.7110768314742018e-06
+    },
+    {
+      "frame": 4942,
+      "type": "boundary",
+      "score": 1.8771252143778838e-06
+    },
+    {
+      "frame": 4979,
+      "type": "boundary",
+      "score": 7.85974225436803e-06
+    },
+    {
+      "frame": 5013,
+      "type": "boundary",
+      "score": 6.97860014042817e-05
+    },
+    {
+      "frame": 5079,
+      "type": "boundary",
+      "score": 6.786188896512613e-05
+    },
+    {
+      "frame": 5131,
+      "type": "boundary",
+      "score": 1.7240990928257816e-05
+    },
+    {
+      "frame": 5292,
+      "type": "boundary",
+      "score": 2.542551555961836e-05
+    },
+    {
+      "frame": 5307,
+      "type": "boundary",
+      "score": 2.748214865277987e-05
+    },
+    {
+      "frame": 5371,
+      "type": "boundary",
+      "score": 4.960047135682544e-06
+    },
+    {
+      "frame": 5430,
+      "type": "boundary",
+      "score": 9.993508137995377e-05
+    },
+    {
+      "frame": 5518,
+      "type": "boundary",
+      "score": 5.013003828935325e-06
+    },
+    {
+      "frame": 5579,
+      "type": "boundary",
+      "score": 2.924812724813819e-05
+    },
+    {
+      "frame": 5809,
+      "type": "boundary",
+      "score": 2.9164547754589876e-07
+    },
+    {
+      "frame": 5844,
+      "type": "boundary",
+      "score": 0.0004658631805796176
+    },
+    {
+      "frame": 6018,
+      "type": "boundary",
+      "score": 6.53831593808718e-05
+    },
+    {
+      "frame": 6032,
+      "type": "boundary",
+      "score": 0.0009421783033758402
+    },
+    {
+      "frame": 6048,
+      "type": "boundary",
+      "score": 3.8936977944104e-05
+    },
+    {
+      "frame": 6088,
+      "type": "boundary",
+      "score": 4.7349694796139374e-06
+    },
+    {
+      "frame": 6128,
+      "type": "boundary",
+      "score": 1.1744869880203623e-05
+    },
+    {
+      "frame": 6168,
+      "type": "boundary",
+      "score": 2.2724553616626508e-07
+    },
+    {
+      "frame": 6208,
+      "type": "boundary",
+      "score": 5.7755049056140706e-05
+    },
+    {
+      "frame": 6228,
+      "type": "boundary",
+      "score": 1.6381389968955773e-06
+    },
+    {
+      "frame": 6268,
+      "type": "boundary",
+      "score": 6.691140242764959e-06
+    },
+    {
+      "frame": 6308,
+      "type": "boundary",
+      "score": 4.059728598804213e-05
+    },
+    {
+      "frame": 6348,
+      "type": "boundary",
+      "score": 3.1821800803299993e-06
+    },
+    {
+      "frame": 6388,
+      "type": "boundary",
+      "score": 3.317877053632401e-05
+    },
+    {
+      "frame": 6488,
+      "type": "boundary",
+      "score": 1.1052437912439927e-05
+    },
+    {
+      "frame": 6623,
+      "type": "boundary",
+      "score": 0.00018714390171226114
+    },
+    {
+      "frame": 6670,
+      "type": "boundary",
+      "score": 1.7281830366755457e-07
+    },
+    {
+      "frame": 6713,
+      "type": "boundary",
+      "score": 4.172768967691809e-05
+    },
+    {
+      "frame": 6753,
+      "type": "boundary",
+      "score": 5.012233941670274e-06
+    },
+    {
+      "frame": 6833,
+      "type": "boundary",
+      "score": 9.452245990360097e-07
+    },
+    {
+      "frame": 7013,
+      "type": "boundary",
+      "score": 5.522929859580472e-05
+    },
+    {
+      "frame": 7093,
+      "type": "boundary",
+      "score": 6.744403435732238e-06
+    },
+    {
+      "frame": 7131,
+      "type": "boundary",
+      "score": 9.539298844174482e-07
+    },
+    {
+      "frame": 7172,
+      "type": "boundary",
+      "score": 0.009055777452886105
+    },
+    {
+      "frame": 7218,
+      "type": "boundary",
+      "score": 0.29241275787353516
+    },
+    {
+      "frame": 7325,
+      "type": "boundary",
+      "score": 2.5469489628449082e-05
+    },
+    {
+      "frame": 7400,
+      "type": "boundary",
+      "score": 4.782174983120058e-06
+    },
+    {
+      "frame": 7500,
+      "type": "boundary",
+      "score": 7.5464986366569065e-06
+    },
+    {
+      "frame": 7546,
+      "type": "boundary",
+      "score": 1.3123215467203408e-05
+    },
+    {
+      "frame": 7613,
+      "type": "boundary",
+      "score": 4.1477733248029836e-06
+    },
+    {
+      "frame": 7661,
+      "type": "boundary",
+      "score": 7.1816117497292e-07
+    },
+    {
+      "frame": 7732,
+      "type": "boundary",
+      "score": 0.00042702569044195116
+    },
+    {
+      "frame": 7769,
+      "type": "boundary",
+      "score": 2.193317050114274e-05
+    },
+    {
+      "frame": 8024,
+      "type": "boundary",
+      "score": 4.481839368963847e-06
+    },
+    {
+      "frame": 8085,
+      "type": "boundary",
+      "score": 0.009316211566329002
+    },
+    {
+      "frame": 8091,
+      "type": "boundary",
+      "score": 0.0001011812491924502
+    },
+    {
+      "frame": 8154,
+      "type": "boundary",
+      "score": 7.124963303795084e-05
+    },
+    {
+      "frame": 8312,
+      "type": "boundary",
+      "score": 0.02431301213800907
+    },
+    {
+      "frame": 8945,
+      "type": "boundary",
+      "score": 3.1966096685209777e-06
+    },
+    {
+      "frame": 9009,
+      "type": "boundary",
+      "score": 4.9357127863913774e-05
+    },
+    {
+      "frame": 9080,
+      "type": "boundary",
+      "score": 2.7531712021300336e-06
+    },
+    {
+      "frame": 9148,
+      "type": "boundary",
+      "score": 1.1202156201761682e-05
+    },
+    {
+      "frame": 9379,
+      "type": "boundary",
+      "score": 0.00010224475408904254
+    },
+    {
+      "frame": 9420,
+      "type": "boundary",
+      "score": 6.482951903308276e-06
+    },
+    {
+      "frame": 9468,
+      "type": "boundary",
+      "score": 1.1705107681336813e-05
+    },
+    {
+      "frame": 9507,
+      "type": "boundary",
+      "score": 0.0001333706604782492
+    },
+    {
+      "frame": 9575,
+      "type": "boundary",
+      "score": 9.74254944594577e-05
+    },
+    {
+      "frame": 9584,
+      "type": "boundary",
+      "score": 2.982739533763379e-05
+    },
+    {
+      "frame": 9593,
+      "type": "boundary",
+      "score": 1.4402970009541605e-05
+    },
+    {
+      "frame": 9719,
+      "type": "boundary",
+      "score": 0.0007323612808249891
+    },
+    {
+      "frame": 9795,
+      "type": "boundary",
+      "score": 0.00031957050669007003
+    },
+    {
+      "frame": 9850,
+      "type": "boundary",
+      "score": 7.251698207255686e-06
+    },
+    {
+      "frame": 9891,
+      "type": "boundary",
+      "score": 0.0001588479644851759
+    },
+    {
+      "frame": 9987,
+      "type": "boundary",
+      "score": 5.583548272625194e-07
+    },
+    {
+      "frame": 10016,
+      "type": "boundary",
+      "score": 3.613207445596345e-05
+    },
+    {
+      "frame": 10081,
+      "type": "boundary",
+      "score": 0.00018614126020111144
+    },
+    {
+      "frame": 10097,
+      "type": "boundary",
+      "score": 0.0026626873295754194
+    },
+    {
+      "frame": 10125,
+      "type": "boundary",
+      "score": 0.0003449038485996425
+    },
+    {
+      "frame": 10184,
+      "type": "boundary",
+      "score": 3.6141261716693407e-06
+    },
+    {
+      "frame": 10234,
+      "type": "boundary",
+      "score": 0.0012496581766754389
+    },
+    {
+      "frame": 10260,
+      "type": "boundary",
+      "score": 1.92625998352014e-06
+    },
+    {
+      "frame": 10303,
+      "type": "boundary",
+      "score": 3.058280526602175e-06
+    },
+    {
+      "frame": 10339,
+      "type": "boundary",
+      "score": 0.005074492190033197
+    },
+    {
+      "frame": 10409,
+      "type": "boundary",
+      "score": 5.039804364059819e-06
+    },
+    {
+      "frame": 10453,
+      "type": "boundary",
+      "score": 0.01872735284268856
+    },
+    {
+      "frame": 10468,
+      "type": "boundary",
+      "score": 0.0002807588898576796
+    },
+    {
+      "frame": 10574,
+      "type": "boundary",
+      "score": 0.00012025280011584982
+    },
+    {
+      "frame": 10613,
+      "type": "boundary",
+      "score": 0.012105196714401245
+    },
+    {
+      "frame": 10637,
+      "type": "boundary",
+      "score": 0.0001753726101014763
+    },
+    {
+      "frame": 10678,
+      "type": "boundary",
+      "score": 0.002727149985730648
+    },
+    {
+      "frame": 10842,
+      "type": "boundary",
+      "score": 0.00017297682643402368
+    },
+    {
+      "frame": 10999,
+      "type": "boundary",
+      "score": 5.787916052213404e-06
+    },
+    {
+      "frame": 11056,
+      "type": "boundary",
+      "score": 0.00019666115986183286
+    },
+    {
+      "frame": 11096,
+      "type": "boundary",
+      "score": 0.2743391990661621
+    },
+    {
+      "frame": 11188,
+      "type": "boundary",
+      "score": 0.012818269431591034
+    },
+    {
+      "frame": 11312,
+      "type": "boundary",
+      "score": 3.388564437045716e-05
+    },
+    {
+      "frame": 11349,
+      "type": "boundary",
+      "score": 4.79797608932131e-06
+    },
+    {
+      "frame": 11524,
+      "type": "boundary",
+      "score": 1.75580116774654e-05
+    },
+    {
+      "frame": 11560,
+      "type": "boundary",
+      "score": 6.635670615651179e-06
+    },
+    {
+      "frame": 11612,
+      "type": "boundary",
+      "score": 0.00043371334322728217
+    },
+    {
+      "frame": 11671,
+      "type": "boundary",
+      "score": 2.832396057783626e-05
+    },
+    {
+      "frame": 11729,
+      "type": "boundary",
+      "score": 0.00016896163288038224
+    },
+    {
+      "frame": 11773,
+      "type": "boundary",
+      "score": 0.007267248351126909
+    },
+    {
+      "frame": 12568,
+      "type": "boundary",
+      "score": 0.06677532196044922
+    },
+    {
+      "frame": 13919,
+      "type": "boundary",
+      "score": 0.09012876451015472
+    },
+    {
+      "frame": 13942,
+      "type": "boundary",
+      "score": 3.937973360734759e-06
+    },
+    {
+      "frame": 14314,
+      "type": "boundary",
+      "score": 0.006745679769665003
+    }
+  ],
+  "params": {
+    "prob_threshold": 0.296,
+    "weights": "/Users/rmovva/localRepo/ai/TransNetV2_sceneDetection/external/AutoShot/ckpt_0_200_0.pth",
+    "device": "cpu",
+    "autoshot_repo": "/Users/rmovva/localRepo/ai/TransNetV2_sceneDetection/external/AutoShot"
+  },
+  "video": "BigBuckBunny_320x180.mp4",
+  "tool": "autoshot",
+  "runtime_sec": 87.094
+}

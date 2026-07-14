@@ -1,0 +1,26 @@
+# --- PySceneDetect (classical baseline) ---
+# opencv comes from the explicit opencv-python pin below (scenedetect 0.7 dropped the [opencv] extra)
+scenedetect>=0.6.4
+
+# --- TransNetV2 (learned model, PyTorch runtime) ---
+# PyTorch port of TransNetV2. Exposes predict_video / predictions_to_scenes,
+# matching the TF API (see harness.run_transnetv2). Requires Python >=3.10.
+torch>=2.0
+transnetv2-pytorch>=1.0.5
+
+# --- AutoShot (learned NAS model, PyTorch runtime) ---
+# No pip package: run `bash setup_autoshot.sh` to clone github.com/wentaozhu/AutoShot
+# into external/AutoShot and fetch ckpt_0_200_0.pth. Reuses the torch pin above.
+# gdown is optional — only used to attempt the Google Drive weights pull.
+gdown>=4.7
+
+# --- shared / harness ---
+# headless build: no GUI (we only use VideoCapture), avoids dylib clashes with PyAV
+opencv-python-headless>=4.8
+numpy>=1.24
+ffmpeg-python>=0.2.0      # TransNetV2 uses ffmpeg to decode/resample frames
+av>=10.0                  # optional PySceneDetect backend (harness --backend pyav)
+
+# --- metrics / article figures ---
+pandas>=2.0
+matplotlib>=3.7

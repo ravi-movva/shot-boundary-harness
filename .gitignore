@@ -1,0 +1,62 @@
+# working draft — publishable version is article.md
+article_draft.md
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# secrets
+.env
+.env.*
+*.pem
+
+# cloned research code + model weights (setup_autoshot.sh)
+external/
+*.pth
+
+# test media (fetch_sintel.sh / generate_clip.py)
+data/*.mp4
+clips/
+clips/*.mp4
+scene_pipeline/clip.mp4
+
+# generated benchmark artifacts
+signal.pdf
+signal.png
+scene_pipeline/signal.pdf
+scene_pipeline/signal.png
+scene_pipeline/results.json
+
+# latex
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# narrative / marketing — kept out of the public code repo
+6day_plan.md
+article.md
+story_why_pyscenedetect_misses.md
+the_cut.tex
+The_Cut_That_Wasnt_There_TeachingCase.pdf
+linkedin/

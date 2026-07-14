@@ -1,0 +1,40 @@
+{
+  "fps": 24,
+  "width": 320,
+  "height": 180,
+  "n_frames": 504,
+  "events": [
+    {
+      "type": "cut",
+      "frame": 48
+    },
+    {
+      "type": "dissolve",
+      "start": 96,
+      "end": 125
+    },
+    {
+      "type": "cut",
+      "frame": 174
+    },
+    {
+      "type": "dissolve",
+      "start": 222,
+      "end": 251
+    },
+    {
+      "type": "fade",
+      "start": 300,
+      "end": 329
+    },
+    {
+      "type": "cut",
+      "frame": 378
+    },
+    {
+      "type": "dissolve",
+      "start": 426,
+      "end": 455
+    }
+  ]
+}
